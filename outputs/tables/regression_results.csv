@@ -1,0 +1,12 @@
+model,variable,coef,se_hc3,p_value,r_squared
+Model A,Intercept,67.723,7.505,0.0,0.412
+Model A,income_10k,-3.453,1.204,0.004,0.412
+Model A,emissions_intensity_tco2_mwh,6.962,2.394,0.004,0.412
+Model B,Intercept,58.414,4.724,0.0,0.676
+Model B,income_10k,-0.586,0.76,0.441,0.676
+Model B,emissions_intensity_tco2_mwh,0.301,0.72,0.676,0.676
+Model B,any_price,-17.518,2.789,0.0,0.676
+Model C,Intercept,55.614,1.541,0.0,0.674
+Model C,poverty_rate_pct,-0.093,0.119,0.436,0.674
+Model C,emissions_intensity_tco2_mwh,0.591,0.845,0.484,0.674
+Model C,any_price,-18.606,3.409,0.0,0.674

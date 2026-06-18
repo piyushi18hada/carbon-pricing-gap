@@ -1,0 +1,51 @@
+state,abbr,region,carbon_price_usd_tco2,gap_usd_tco2,gap_pct_scc,median_income_usd,poverty_rate_pct,emissions_intensity_tco2_mwh,co2_per_capita
+Alabama,AL,South,0.0,55.0,100.0,54943,16.8,1.54,20.1
+Alaska,AK,West,0.0,55.0,100.0,77790,10.5,1.21,30.5
+Arizona,AZ,West,0.0,55.0,100.0,62055,13.5,0.82,12.2
+Arkansas,AR,South,0.0,55.0,100.0,52123,16.4,1.31,19.8
+California,CA,West,35.47,19.53,35.5,80440,11.5,0.41,8.9
+Colorado,CO,West,0.0,55.0,100.0,75231,10.2,0.98,14.2
+Connecticut,CT,Northeast,13.85,41.15,74.8,83572,9.4,0.38,9.3
+Delaware,DE,Northeast,13.85,41.15,74.8,72724,10.6,0.68,13.4
+Florida,FL,South,0.0,55.0,100.0,59227,14.1,0.88,10.8
+Georgia,GA,South,0.0,55.0,100.0,61224,14.6,0.92,13.5
+Hawaii,HI,West,0.0,55.0,100.0,83102,10.6,1.47,8.2
+Idaho,ID,West,0.0,55.0,100.0,60999,11.5,0.18,12.8
+Illinois,IL,Midwest,0.0,55.0,100.0,72205,12.1,0.72,14.3
+Indiana,IN,Midwest,0.0,55.0,100.0,61944,13.1,1.62,22.6
+Iowa,IA,Midwest,0.0,55.0,100.0,65429,11.2,0.79,23.1
+Kansas,KS,Midwest,0.0,55.0,100.0,62087,12.0,0.97,21.4
+Kentucky,KY,South,0.0,55.0,100.0,54527,16.8,1.61,22.7
+Louisiana,LA,South,0.0,55.0,100.0,54952,19.0,1.08,28.9
+Maine,ME,Northeast,13.85,41.15,74.8,63197,11.7,0.29,11.2
+Maryland,MD,Northeast,13.85,41.15,74.8,90203,9.0,0.61,10.7
+Massachusetts,MA,Northeast,13.85,41.15,74.8,89026,10.1,0.37,8.8
+Michigan,MI,Midwest,0.0,55.0,100.0,63202,13.5,1.02,15.4
+Minnesota,MN,Midwest,0.0,55.0,100.0,77706,10.0,0.71,16.3
+Mississippi,MS,South,0.0,55.0,100.0,46637,19.1,1.08,18.6
+Missouri,MO,Midwest,0.0,55.0,100.0,59196,13.2,1.4,18.9
+Montana,MT,West,0.0,55.0,100.0,57153,13.4,0.94,19.8
+Nebraska,NE,Midwest,0.0,55.0,100.0,67238,10.6,0.91,24.5
+Nevada,NV,West,0.0,55.0,100.0,63276,13.0,0.79,11.9
+New Hampshire,NH,Northeast,13.85,41.15,74.8,88465,7.3,0.27,9.8
+New Jersey,NJ,Northeast,13.85,41.15,74.8,96473,9.5,0.39,9.4
+New Mexico,NM,West,0.0,55.0,100.0,53992,18.9,1.2,19.2
+New York,NY,Northeast,13.85,41.15,74.8,74314,13.0,0.32,8.2
+North Carolina,NC,South,0.0,55.0,100.0,60516,15.0,0.89,12.5
+North Dakota,ND,Midwest,0.0,55.0,100.0,68882,10.2,1.89,68.8
+Ohio,OH,Midwest,0.0,55.0,100.0,62262,13.9,1.25,18.2
+Oklahoma,OK,South,0.0,55.0,100.0,55826,15.7,0.88,22.3
+Oregon,OR,West,0.0,55.0,100.0,70084,11.8,0.27,9.8
+Pennsylvania,PA,Northeast,0.0,55.0,100.0,67587,11.7,0.89,15.3
+Rhode Island,RI,Northeast,13.85,41.15,74.8,74008,11.5,0.3,7.8
+South Carolina,SC,South,0.0,55.0,100.0,58234,14.6,1.03,14.8
+South Dakota,SD,Midwest,0.0,55.0,100.0,61729,12.0,0.47,19.4
+Tennessee,TN,South,0.0,55.0,100.0,57573,15.3,0.89,16.0
+Texas,TX,South,0.0,55.0,100.0,67321,14.2,0.87,19.6
+Utah,UT,West,0.0,55.0,100.0,79133,10.0,1.2,14.8
+Vermont,VT,Northeast,13.85,41.15,74.8,72431,10.9,0.03,9.1
+Virginia,VA,South,0.0,55.0,100.0,80963,10.2,0.62,13.1
+Washington,WA,West,51.0,4.0,7.3,87648,10.4,0.24,9.4
+West Virginia,WV,South,0.0,55.0,100.0,50884,17.7,1.93,35.8
+Wisconsin,WI,Midwest,0.0,55.0,100.0,67080,11.2,0.99,16.4
+Wyoming,WY,West,0.0,55.0,100.0,65304,10.0,2.04,96.2
